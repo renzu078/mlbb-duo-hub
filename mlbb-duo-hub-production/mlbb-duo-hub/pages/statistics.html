@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistics · MLBB Duo Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('duo-theme')||'dark'}catch(e){}</script></head>
+<body data-page="statistics" data-base="../">
+<header class="top"><a class="brand" href="../index.html"><svg class="crest" viewBox="0 0 32 36"><path d="M16 1l14 6v13c0 7-6 12-14 15C8 32 2 27 2 20V7z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 12l6 9 6-9" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><b>Duo Hub</b></a><nav id="nav"></nav><span id="saved" data-s="none">Loading…</span><button id="themeBtn" class="icon-btn" aria-label="Toggle theme"></button></header>
+<main id="app"><div id="notice" class="notice"></div>
+<div class="ph"><h1>Duo statistics</h1><p>Everything here is calculated from your saved matches.</p></div>
+<div class="seg four"><label><input type="radio" name="per" value="week"><span>This week</span></label><label><input type="radio" name="per" value="month"><span>This month</span></label><label><input type="radio" name="per" value="season" checked><span>Current season</span></label><label><input type="radio" name="per" value="all"><span>All time (this season)</span></label></div>
+<section class="strip" id="kpi"></section>
+<div class="panel" id="empty" hidden><p class="empty">No matches in this period yet. Record a match from the dashboard to see your charts.</p></div>
+<div id="charts"><div class="charts">
+<div class="panel"><h2>Victories and defeats</h2><div class="cbox"><canvas id="cWL"></canvas></div></div>
+<div class="panel"><h2>Win rate trend</h2><div class="cbox"><canvas id="cTrend"></canvas></div></div>
+<div class="panel"><h2>Most used heroes</h2><div class="cbox"><canvas id="cUse"></canvas></div></div>
+<div class="panel"><h2>Hero win rate (%)</h2><div class="cbox"><canvas id="cHero"></canvas></div></div>
+<div class="panel"><h2>MVP distribution</h2><div class="cbox"><canvas id="cMvp"></canvas></div></div>
+<div class="panel"><h2>Duo hero combinations</h2><div id="combos"></div></div>
+<div class="panel wide"><h2>Player comparison</h2><div id="pcmp" class="scroll"></div></div></div></div>
+</main>
+<div id="toast" role="status"></div>
+<script src="../data/heroes.js"></script>
+<script src="../js/database.js"></script><script src="../js/storage.js"></script><script src="../js/navigation.js"></script><script src="../js/data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script><script src="../js/statistics.js"></script>
+</body></html>

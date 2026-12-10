@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Match history · MLBB Duo Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('duo-theme')||'dark'}catch(e){}</script></head>
+<body data-page="matches" data-base="../">
+<header class="top"><a class="brand" href="../index.html"><svg class="crest" viewBox="0 0 32 36"><path d="M16 1l14 6v13c0 7-6 12-14 15C8 32 2 27 2 20V7z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 12l6 9 6-9" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><b>Duo Hub</b></a><nav id="nav"></nav><span id="saved" data-s="none">Loading…</span><button id="themeBtn" class="icon-btn" aria-label="Toggle theme"></button></header>
+<main id="app"><div id="notice" class="notice"></div>
+<div class="ph"><h1>Match history</h1><p id="count"></p></div>
+<div class="filters">
+<input id="fQ" type="search" placeholder="Search hero or note…" aria-label="Search">
+<select id="fRes" aria-label="Result"><option value="">All results</option><option value="win">Victories</option><option value="loss">Defeats</option></select>
+<select id="fHero" aria-label="Hero"></select>
+<select id="fMvp" aria-label="MVP"><option value="">Any MVP</option><option value="1"></option><option value="2"></option><option value="0">No MVP</option></select>
+<input id="fFrom" type="date" aria-label="From date"><input id="fTo" type="date" aria-label="To date"></div>
+<div class="panel"><div id="list"></div></div>
+<button class="fab" id="addBtn">+ ADD NEW MATCH</button>
+</main>
+<div id="toast" role="status"></div>
+<script src="../data/heroes.js"></script>
+<script src="../js/database.js"></script><script src="../js/storage.js"></script><script src="../js/navigation.js"></script><script src="../js/data.js"></script><script src="../js/gamification.js"></script>
+<script src="../js/matches.js"></script><script src="../js/history.js"></script>
+</body></html>

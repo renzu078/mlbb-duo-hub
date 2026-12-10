@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seasons · MLBB Duo Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('duo-theme')||'dark'}catch(e){}</script></head>
+<body data-page="seasons" data-base="../">
+<header class="top"><a class="brand" href="../index.html"><svg class="crest" viewBox="0 0 32 36"><path d="M16 1l14 6v13c0 7-6 12-14 15C8 32 2 27 2 20V7z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 12l6 9 6-9" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><b>Duo Hub</b></a><nav id="nav"></nav><span id="saved" data-s="none">Loading…</span><button id="themeBtn" class="icon-btn" aria-label="Toggle theme"></button></header>
+<main id="app"><div id="notice" class="notice"></div>
+<div class="ph"><h1>Season management</h1><p>One active season at a time. Resetting erases that season's gameplay for good.</p></div>
+<div class="panel" id="info"></div>
+<div class="cols"><div class="panel"><h2>Season settings</h2><form id="sf" class="fgrid"><label class="f">Season name<input id="sName" maxlength="30" required></label><label class="f">Target matches<input id="sTarget" type="number" min="1" max="9999" required></label><label class="f">Target win rate (%)<input id="sWr" type="number" min="1" max="100" required></label><p class="err" id="sErr"></p><div class="row"><button class="btn">Save settings</button></div></form></div>
+<div class="panel"><h2>Start a new season</h2><p class="empty">Replaces the current season with a fresh one. The current season's gameplay is erased (no archive is kept).</p><form id="nf" class="fgrid"><label class="f">New season name<input id="nName" maxlength="30" required placeholder="e.g. Season 2"></label><label class="f">Target matches<input id="nTarget" type="number" min="1" max="9999" required></label><label class="f">Target win rate (%)<input id="nWr" type="number" min="1" max="100" required></label><p class="err" id="nErr"></p><div class="row"><button class="btn danger">Start new season…</button></div></form></div></div>
+<div class="panel zone"><h2>Reset season</h2><p class="empty">Deletes every match, statistic, mission progress, EXP, level and achievement of this season and starts a fresh season. Player profiles and settings are kept. Requires two confirmations.</p><button class="btn danger big" id="resetBtn">RESET SEASON</button></div>
+</main>
+<div id="toast" role="status"></div>
+<script src="../data/heroes.js"></script>
+<script src="../js/database.js"></script><script src="../js/storage.js"></script><script src="../js/navigation.js"></script><script src="../js/data.js"></script>
+<script src="../js/gamification.js"></script><script src="../js/reset.js"></script><script src="../js/seasons.js"></script>
+</body></html>

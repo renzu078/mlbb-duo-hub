@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings · MLBB Duo Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('duo-theme')||'dark'}catch(e){}</script></head>
+<body data-page="settings" data-base="../">
+<header class="top"><a class="brand" href="../index.html"><svg class="crest" viewBox="0 0 32 36"><path d="M16 1l14 6v13c0 7-6 12-14 15C8 32 2 27 2 20V7z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 12l6 9 6-9" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><b>Duo Hub</b></a><nav id="nav"></nav><span id="saved" data-s="none">Loading…</span><button id="themeBtn" class="icon-btn" aria-label="Toggle theme"></button></header>
+<main id="app"><div id="notice" class="notice"></div>
+<div class="ph"><h1>Settings</h1><p>Data and storage.</p></div>
+<div class="panel"><h2>Storage</h2><div id="store"></div><p class="empty">Data lives in this browser on this device. It can be lost if browser data is cleared or the browser profile is reset. Use Backup below to protect your data.</p></div>
+<div class="panel"><h2>Backup</h2><p class="empty">Export everything (matches, season, profiles, avatars, theme) to a JSON file and keep it somewhere safe. Importing a backup replaces all current data after you confirm.</p><p class="empty" id="lastBk"></p><div class="row left"><button class="btn" id="exBtn">Export backup</button><label class="btn ghost" for="imFile">Import backup…</label><input type="file" id="imFile" accept="application/json,.json" hidden></div><ul class="errs" id="bErr"></ul></div>
+<div class="panel zone"><h2>Danger zone</h2><p class="empty">RESET ALL DATA erases everything: matches, seasons, player profiles, the duo name and preferences. This is separate from Reset Season (found on the Seasons page). Requires three confirmations.</p><button class="btn danger big" id="wipeBtn">RESET ALL DATA</button></div>
+</main>
+<div id="toast" role="status"></div>
+<script src="../data/heroes.js"></script>
+<script src="../js/database.js"></script><script src="../js/storage.js"></script><script src="../js/navigation.js"></script><script src="../js/data.js"></script>
+<script src="../js/reset.js"></script><script src="../js/backup.js"></script><script src="../js/settings.js"></script>
+</body></html>
